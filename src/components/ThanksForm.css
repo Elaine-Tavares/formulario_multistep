@@ -1,0 +1,52 @@
+.thanks_container{
+    text-align: center; 
+}
+
+.thanks_container span{
+    color: blue;
+    margin-left: 3px;
+}
+
+.thanks_container h2{
+    margin-top: -1rem;
+    margin-bottom: 1rem;
+}
+
+.thanks_container p{
+    margin-bottom: .5rem; 
+}
+
+.thanks_container h3{
+    margin: 1.2rem 0 1.5rem 0;   
+}
+
+.review_data{
+    text-align: left;
+}
+
+.review_data svg{
+    margin-left: 5px;
+    font-size: 1.6rem;
+    fill: blue;
+}
+
+.review_data span{
+    font-weight: bold;
+}
+
+.review{
+    display: flex;
+    align-items: center;
+}
+
+.comment{
+    display: flex;
+}
+
+.comment p{
+    color: blue;
+}
+
+.resultado{
+    height: 120px;
+}

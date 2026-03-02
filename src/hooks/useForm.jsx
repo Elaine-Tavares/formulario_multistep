@@ -24,6 +24,9 @@ export default function useForm(steps){
   // Verifica se está no último step
  const isLastStep = currentStep === steps.length - 1 ? true : false;
 
+  // Verifica se está no último step
+ const isPenultimateStep = currentStep === steps.length - 2 ? true : false;
+
   // Verifica se está no primeiro step
  const isFirstStep = currentStep === 0 ? true : false;
 
@@ -41,8 +44,10 @@ export default function useForm(steps){
   isLastStep,
 
   //Indica se é o primeiro step
-  isFirstStep
+  isFirstStep,
 
+  //Indica penúltimo step
+  isPenultimateStep,
  };
 
 }
