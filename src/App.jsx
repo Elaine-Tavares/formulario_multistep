@@ -2,6 +2,7 @@ import { GiPreviousButton, GiNextButton } from "react-icons/gi";
 import { BsFillSendFill } from "react-icons/bs";
 
 import Navbar from "./components/navbar/Navbar";
+import Footer from "./components/footer/Footer";
 
 // Componentes de cada etapa do formulário
 import UserForm from "./components/UserForm";
@@ -13,7 +14,7 @@ import Steps from "./components/Steps";
 // Hooks 
 import useForm from "./hooks/useForm";//Hook personalizado que controla os steps
 import { useState } from "react";
-import Footer from "./components/footer/footer";
+
 
 function App() {
   const [name, setName] = useState("")
